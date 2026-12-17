@@ -1,0 +1,16 @@
+policy mode shop | win% earned spent wallet S% finale% (all attempts, before redemption)
+safe same True 83.72 25.14 11.66 16.48 0.00 0.00
+safe split True 82.70 20.31 8.87 14.44 0.00 0.00
+safe solo True 82.14 20.25 8.94 14.30 0.00 0.00
+safe same False 63.92 24.10 0.00 27.10 0.00 0.00
+safe reserve True 78.61 24.93 6.12 21.82 0.00 0.00
+mixed same True 75.92 33.72 16.89 19.83 8.43 26.70
+mixed split True 75.53 29.37 16.20 16.16 6.55 16.50
+mixed solo True 74.66 29.81 18.19 14.62 1.13 0.00
+mixed same False 46.70 29.52 0.00 32.52 4.04 21.78
+mixed reserve True 70.83 32.64 10.92 24.72 5.71 33.38
+bold same True 32.13 42.92 24.99 20.93 0.35 24.69
+bold split True 30.73 40.64 25.86 17.78 0.10 15.37
+bold solo True 34.12 40.91 27.92 15.99 0.00 0.00
+bold same False 6.50 34.65 0.00 37.65 0.00 6.50
+bold reserve True 20.41 39.67 14.55 28.12 0.00 18.92
